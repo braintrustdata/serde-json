@@ -1,5 +1,5 @@
 [package]
-name = "serde_json"
+name = "braintrust_serde_json_float_roundtrip"
 version = "1.0.150"
 authors = ["Erick Tryzelaar <erick.tryzelaar@gmail.com>", "David Tolnay <dtolnay@gmail.com>"]
 categories = ["encoding", "parser-implementations", "no-std"]
@@ -10,6 +10,9 @@ keywords = ["json", "serde", "serialization"]
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/serde-rs/json"
 rust-version = "1.71"
+
+[lib]
+name = "serde_json"
 
 [dependencies]
 indexmap = { version = "2.2.3", optional = true }
