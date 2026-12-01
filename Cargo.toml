@@ -11,9 +11,6 @@ license = "MIT OR Apache-2.0"
 repository = "https://github.com/serde-rs/json"
 rust-version = "1.61"
 
-[lib]
-name = "serde_json"
-
 [dependencies]
 indexmap = { version = "2.2.3", optional = true }
 itoa = "1.0"

@@ -10,7 +10,7 @@ cargo-fuzz = true
 
 [dependencies]
 libfuzzer-sys = "0.4"
-serde_json = { path = ".." }
+braintrust_serde_json = { path = ".." }
 
 [[bin]]
 name = "from_slice"
