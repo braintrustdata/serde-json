@@ -193,7 +193,7 @@ where
     /// Create a JSON input source to read from a std::io input stream.
     ///
     /// When reading from a source against which short reads are not efficient, such
-    /// as a [`File`], you will want to apply your own buffering because serde_json
+    /// as a [`File`], you will want to apply your own buffering because braintrust_serde_json
     /// will not buffer the input. See [`std::io::BufReader`].
     ///
     /// [`File`]: std::fs::File
